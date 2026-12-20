@@ -1,8 +1,8 @@
-## Note Splashes Offsets For SE 0.6.X & PE 0.6.3 :
+# Note Splashes Offsets For SE 0.6.X & PE 0.6.3 :
 
-# V2 HOTFIX: Fix some shit here lol 
+## V2 HOTFIX: Fix some shit here lol 
 
-# V2: Support for animation speed (FPS)
+## V2: Support for animation speed (FPS)
 
 **What did i do?**
 I created a small Lua script that acts as a "bridge", forcing PE 0.6.3 to read a `noteSplashes.txt` file and apply the offsets to the note splashes in real-time during gameplay, which the engine doesn't do natively in this version.
@@ -31,15 +31,15 @@ note splash
 ```
 ~~**NO ANIM FPS DELETE THAT SHIT**~~ (Now its **Support for animation speed (FPS)**)
 
-## Enable (noteSplashes) in UE 0.5.5 + RGB + Pixel SUPPORT :
+# Enable (noteSplashes) in UE 0.5.5 + RGB + Pixel SUPPORT :
 
-# V6:
+## V6:
 
 - WE HAVE NOTE SPLASH OFFSETS INSIDE NOTE SPLASH JUST LIKE `Note Splashes Offsets For SE 0.6.X & PE 0.6.3`
 
 - RGB have now mult and enable rgb in custom notetype
 
-# V5:
+## V5:
 
 - We made it recognize **Pixel Stage** more effectively.
 
@@ -63,9 +63,9 @@ only within **Pixel Stage**.
 
 Not Splash = Pixel image + RGB adjusted + Works only in Pixel Stage.
 
-## Better Hold Cover FOR SOLAR ENGINE + RGB + Pixel SUPPORT:
+# Better Hold Cover FOR SOLAR ENGINE + RGB + Pixel SUPPORT:
 
-# V6:
+## V6:
 
 - We implemented the same robust **Pixel Stage** detection.
 
